@@ -1,0 +1,41 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.stars-component{
+  color: gray;
+  font-size: 40px;
+  cursor: pointer;
+  justify-content: space-around;
+}
+
+.stars-component-clicked{
+  color: black;
+  font-size: 40px;
+  cursor: pointer;
+  justify-content: space-around;
+}
+
+.stars-container{
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
+}
+
+
+
+
+
+export default function StarRating() {
+  return (
+    <div className="feedback-component">
+      <h1>Star Ratings</h1>
+      <div className="stars-container">
+        {[0, 1, 2, 3, 4].map((starIdx) => {
+          return <span className="stars-component">&#9733;</span>;
+        })}
+      </div>
+    </div>
+  );
+}
